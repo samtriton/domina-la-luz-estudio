@@ -18,25 +18,44 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 fbq('init', '1284225866366914');
 fbq('track', 'PageView');
 
+// Identifica esta página en todos los eventos (para separar públicos México / USA)
+window.DL_PIXEL = { sede: 'taller_mx', nombre: 'Domina la Luz en Estudio · Gira México 2027', valor: 7500, moneda: 'MXN' };
+
 window.trackMetaLead = function() {
   if (typeof window.fbq === 'function') {
-    window.fbq('track', 'Lead', {
-      value: 7500,
-      currency: 'MXN',
-      content_name: 'Preventa Domina la Luz en Estudio'
-    });
+    window.fbq('track', 'Lead', { content_name: window.DL_PIXEL.nombre, content_category: window.DL_PIXEL.sede });
   }
   return true;
 };
 
 window.trackMetaContact = function() {
   if (typeof window.fbq === 'function') {
-    window.fbq('track', 'Contact', {
-      content_name: 'Itinerario Domina la Luz en Estudio'
-    });
+    window.fbq('track', 'Contact', { content_name: 'Itinerario Domina la Luz en Estudio', content_category: window.DL_PIXEL.sede });
   }
   return true;
 };
+
+// Visitante interesado: 20 segundos en la página o bajó a la mitad (una sola vez)
+(function () {
+  var P = window.DL_PIXEL, enviado = false;
+  function interesado() {
+    if (enviado || typeof window.fbq !== 'function') return;
+    enviado = true;
+    window.fbq('track', 'ViewContent', { content_name: P.nombre, content_category: P.sede, value: P.valor, currency: P.moneda });
+  }
+  setTimeout(interesado, 20000);
+  window.addEventListener('scroll', function () {
+    var h = document.documentElement;
+    if ((h.scrollTop + window.innerHeight) / h.scrollHeight > 0.5) interesado();
+  }, { passive: true });
+  // Le dio play a un video (VSL, taller o testimonio)
+  document.addEventListener('play', function (e) {
+    var v = e.target;
+    if (!v || v.tagName !== 'VIDEO' || v.getAttribute('data-dl-visto') || typeof window.fbq !== 'function') return;
+    v.setAttribute('data-dl-visto', '1');
+    window.fbq('trackCustom', 'VioVideo', { content_category: P.sede, video: (v.getAttribute('src') || '').split('/').pop() });
+  }, true);
+})();
 
 window.dlFaqToggle = function(btn) {
   var answer = btn.nextElementSibling;
@@ -73,13 +92,17 @@ document.addEventListener('click', function (e) {
     window.fbq('track', 'InitiateCheckout', {
       value: Number(btn.getAttribute('data-amount')) || 2500,
       currency: 'MXN',
-      content_name: 'Domina la Luz en Estudio · ' + btn.getAttribute('data-pay')
+      content_name: 'Domina la Luz en Estudio · ' + btn.getAttribute('data-pay'),
+      content_category: 'taller_mx'
     });
   }
   if (url) { e.preventDefault(); window.open(url, '_blank', 'noopener'); }
 });
 
 window.dlCopy = function (btn, text) {
+  if (typeof window.fbq === 'function') {
+    window.fbq('track', 'AddPaymentInfo', { content_category: 'taller_mx', value: 2500, currency: 'MXN' });
+  }
   var done = function () { var t = btn.textContent; btn.textContent = '✓ Copiado'; setTimeout(function () { btn.textContent = t; }, 1800); };
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(done, function () { window.prompt('Copia el número:', text); });
