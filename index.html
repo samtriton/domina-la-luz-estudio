@@ -19,11 +19,11 @@ fbq('init', '1284225866366914');
 fbq('track', 'PageView');
 
 // Identifica esta página en todos los eventos (para separar públicos México / USA)
-window.DL_PIXEL = { sede: 'taller_mx', nombre: 'Domina la Luz en Estudio · Gira México 2027', valor: 7500, moneda: 'MXN' };
+window.DL_PIXEL = { sede: 'taller_mx', nombre: 'Domina la Luz en Estudio · Gira México 2027', valor: 6800, moneda: 'MXN' };
 
 window.trackMetaLead = function() {
   if (typeof window.fbq === 'function') {
-    window.fbq('track', 'Lead', { content_name: window.DL_PIXEL.nombre, content_category: window.DL_PIXEL.sede });
+    window.fbq('track', 'Lead', { value: 6800, currency: 'MXN', content_name: window.DL_PIXEL.nombre, content_category: window.DL_PIXEL.sede });
   }
   return true;
 };
@@ -77,10 +77,11 @@ src="https://www.facebook.com/tr?id=1284225866366914&ev=PageView&noscript=1"/>
 window.DL_PAGOS = {
   // PayPal → Enlaces y botones de pago → crear link
   paypalAnticipo: 'https://www.paypal.com/ncp/payment/HVHU7YC7UHXPE', // link de $2,500 MXN
-  paypalTotal: 'https://www.paypal.com/ncp/payment/9G45F5EMPNGNE', // link de $7,500 MXN
+  paypalTotal: 'https://www.paypal.com/ncp/payment/9G45F5EMPNGNE', // link de $6,800 MXN
   // Mercado Pago → Link de pago
   mercadoPagoAnticipo: 'https://mpago.la/2a2qW5m', // link de $2,500 MXN
-  mercadoPagoTotal: 'https://mpago.la/1qiQRWM' // link de $7,500 MXN
+  mercadoPagoTotal: 'https://mpago.la/1qiQRWM', // link de $6,800 MXN
+  mercadoPagoMSI: 'https://mpago.li/2bEhdYP' // link de $7,500 MXN, 3 meses sin intereses (tarjeta de crédito)
 };
 
 // Si un link está vacío, el botón abre WhatsApp para pedir ese método.
@@ -149,8 +150,8 @@ window.dlCopy = function (btn, text) {
         <div style="display: inline-flex; flex-direction: column; gap: 10px; border: 1px solid #00e5ff; background: linear-gradient(135deg, rgba(0,229,255,0.10), #0b0f1a); padding: 18px 22px; align-self: flex-start; border-radius: 2px; box-shadow: 0 0 40px rgba(0,229,255,0.18);">
           <span style="display: inline-flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #05070d; background: #00e5ff; padding: 5px 10px; border-radius: 2px; font-weight: 700; align-self: flex-start;">⚡ Solo primeros 5 lugares por sede</span>
           <div style="display: flex; align-items: baseline; gap: 16px;">
-            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #8b98a9; text-decoration: line-through;">$8,500</span>
-            <span style="font-family: 'Bebas Neue', sans-serif; font-size: 44px; color: #00e5ff; line-height: 1;">$7,500 <span style="font-size: 20px; color: #8b98a9;">MXN</span></span>
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #8b98a9; text-decoration: line-through;">$8,000</span>
+            <span style="font-family: 'Bebas Neue', sans-serif; font-size: 44px; color: #00e5ff; line-height: 1;">$6,800 <span style="font-size: 20px; color: #8b98a9;">MXN</span></span>
           </div>
           <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: #8b98a9;">Preventa apartando con $2,500 MXN de anticipo</span>
         </div>
@@ -189,7 +190,7 @@ window.dlCopy = function (btn, text) {
           <a href="#ubicacion" style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: #00e5ff; border: 1px solid #00e5ff; padding: 6px 10px; border-radius: 2px; text-decoration: none;">Ver sedes y cómo llegar →</a>
         </div>
 
-        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #ec1876; letter-spacing: 0.06em;">⚡ Solo 5 lugares en preventa por sede. Al llenarse, sube a $8,500 MXN.</div>
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #ec1876; letter-spacing: 0.06em;">⚡ Solo 5 lugares en preventa por sede. Al llenarse, sube a $8,000 MXN.</div>
 
         <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 10px;">
           <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #8b98a9;">¿Curioso? Mira mi trabajo antes de escribirme:</div>
@@ -558,8 +559,8 @@ window.dlCopy = function (btn, text) {
           <span style="display: inline-flex; align-items: center; gap: 8px; font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #05070d; background: #00e5ff; padding: 6px 14px; border-radius: 2px; font-weight: 700; align-self: flex-start;">⚡ Solo primeros 5 lugares por sede</span>
           <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #8b98a9;">Precio Gira México 2027</div>
           <div style="display: flex; align-items: baseline; gap: 14px;">
-            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #8b98a9; text-decoration: line-through;">costo regular $8,500</span>
-            <span style="font-family: 'Bebas Neue', sans-serif; font-size: 52px; line-height: 1; color: #00e5ff;">$7,500 <span style="font-size: 22px; color: #8b98a9;">MXN</span></span>
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 15px; color: #8b98a9; text-decoration: line-through;">costo regular $8,000</span>
+            <span style="font-family: 'Bebas Neue', sans-serif; font-size: 52px; line-height: 1; color: #00e5ff;">$6,800 <span style="font-size: 22px; color: #8b98a9;">MXN</span></span>
           </div>
           <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14.5px;">
             <div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Lugar asegurado en tu sede</span></div>
@@ -567,7 +568,7 @@ window.dlCopy = function (btn, text) {
             <div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Todos los bonos incluidos</span></div>
             <div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Orden de apartado como comprobante</span></div>
           </div>
-          <p style="margin: 0; color: #8b98a9; font-size: 14.5px; line-height: 1.6;">Aparta tu lugar con <strong style="color: #eaf2f7; font-weight: 700;">$2,500 MXN de anticipo</strong> por PayPal, transferencia Banorte o Mercado Pago. Agotados los primeros 5 lugares de tu sede, aplica el precio regular de $8,500 MXN, sujeto a disponibilidad.</p>
+          <p style="margin: 0; color: #8b98a9; font-size: 14.5px; line-height: 1.6;">Aparta tu lugar con <strong style="color: #eaf2f7; font-weight: 700;">$2,500 MXN de anticipo</strong> por PayPal, transferencia Banorte o Mercado Pago. Agotados los primeros 5 lugares de tu sede, aplica el precio regular de $8,000 MXN, sujeto a disponibilidad.</p>
           <a href="#pago" style="display: flex; justify-content: center; align-items: center; background: #00e5ff; color: #05070d; font-weight: 800; font-size: 16px; padding: 16px 24px; text-decoration: none; border-radius: 2px; margin-top: auto; transition: transform .15s ease, box-shadow .15s ease;" style-hover="transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,229,255,0.35);">Apartar en preventa →</a>
         </div>
       </div>
@@ -595,7 +596,7 @@ window.dlCopy = function (btn, text) {
     <div style="position: relative; max-width: 1150px; margin: 0 auto; padding: 88px 32px;">
       <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #25d366; margin-bottom: 14px;">🔒 Aparta tu lugar</div>
       <h2 style="font-family: 'Bebas Neue', sans-serif; font-size: clamp(38px, 4.5vw, 60px); margin: 0 0 12px; line-height: 1;">Paga como <span style="color: #00e5ff;">te quede mejor</span></h2>
-      <p style="margin: 0 0 44px; color: #8b98a9; font-size: 16px; line-height: 1.65; max-width: 640px;">Aparta con <strong style="color: #eaf2f7; font-weight: 600;">$2,500 MXN</strong> o liquida el total de <strong style="color: #eaf2f7; font-weight: 600;">$7,500 MXN</strong> desde el inicio. El pago llega directo a Samuel León, sin intermediarios.</p>
+      <p style="margin: 0 0 44px; color: #8b98a9; font-size: 16px; line-height: 1.65; max-width: 640px;">Aparta con <strong style="color: #eaf2f7; font-weight: 600;">$2,500 MXN</strong> o liquida el total de <strong style="color: #eaf2f7; font-weight: 600;">$6,800 MXN</strong> desde el inicio. El pago llega directo a Samuel León, sin intermediarios.</p>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; align-items: stretch;">
         <div style="background: #0b0f1a; border-radius: 2px; padding: 30px 24px 24px; display: flex; flex-direction: column; gap: 18px; position: relative; border: 1px solid #00e5ff; box-shadow: 0 0 40px rgba(0,229,255,0.12);"><span style="position: absolute; top: -11px; left: 22px; font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #05070d; background: #00e5ff; padding: 4px 10px; border-radius: 2px; font-weight: 700;">Recomendado</span>
           <div style="display: flex; align-items: center; gap: 12px;">
@@ -608,7 +609,7 @@ window.dlCopy = function (btn, text) {
           <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c7d2dd; line-height: 1.5;"><div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Tarjeta de débito o crédito, sin necesidad de cuenta PayPal</span></div><div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Protección al comprador de PayPal</span></div><div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Apple Pay disponible en iPhone y Mac</span></div></div>
           <div style="display: flex; flex-direction: column; gap: 10px; margin-top: auto;">
             <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20apartar%20mi%20lugar%20en%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20PayPal%20%28%242%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="paypalAnticipo" data-amount="2500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #00e5ff; color: #05070d; border: 1px solid #00e5ff; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Apartar mi lugar</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$2,500 MXN →</span></a>
-            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20pagar%20el%20total%20de%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20PayPal%20%28%247%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="paypalTotal" data-amount="7500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #2a3350; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar el total</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$7,500 MXN →</span></a>
+            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20pagar%20el%20total%20de%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20PayPal%20%28%246%2C800%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="paypalTotal" data-amount="6800" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #2a3350; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar el total</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$6,800 MXN →</span></a>
           </div>
         </div>
         <div style="background: #0b0f1a; border-radius: 2px; padding: 30px 24px 24px; display: flex; flex-direction: column; gap: 18px; position: relative; border: 1px solid #1b2338;">
@@ -622,7 +623,9 @@ window.dlCopy = function (btn, text) {
           <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c7d2dd; line-height: 1.5;"><div style="display: flex; gap: 10px;"><span style="color: #8b5cf6;">✓</span><span>Tarjeta, saldo Mercado Pago o efectivo en OXXO</span></div><div style="display: flex; gap: 10px;"><span style="color: #8b5cf6;">✓</span><span>Link de pago directo y seguro</span></div><div style="display: flex; gap: 10px;"><span style="color: #8b5cf6;">✓</span><span>Confirmación inmediata</span></div></div>
           <div style="display: flex; flex-direction: column; gap: 10px; margin-top: auto;">
             <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20apartar%20mi%20lugar%20en%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20Mercado%20Pago%20%28%242%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoAnticipo" data-amount="2500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #8b5cf6; color: #05070d; border: 1px solid #8b5cf6; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Apartar mi lugar</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$2,500 MXN →</span></a>
-            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20pagar%20el%20total%20de%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20Mercado%20Pago%20%28%247%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoTotal" data-amount="7500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #2a3350; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar el total</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$7,500 MXN →</span></a>
+            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20pagar%20el%20total%20de%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20Mercado%20Pago%20%28%246%2C800%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoTotal" data-amount="6800" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #2a3350; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar el total</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$6,800 MXN →</span></a>
+            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20pagar%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20a%203%20meses%20sin%20intereses%20%28%247%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoMSI" data-amount="7500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #8b5cf6; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar a 3 meses sin intereses</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">3 × $2,500 →</span></a>
+            <div style="font-size: 12px; color: #8b98a9; line-height: 1.5;">3 MSI solo con tarjeta de crédito participante. Total $7,500 MXN.</div>
           </div>
         </div>
         <div style="background: #0b0f1a; border-radius: 2px; padding: 30px 24px 24px; display: flex; flex-direction: column; gap: 18px; position: relative; border: 1px solid #1b2338;">
@@ -647,12 +650,12 @@ window.dlCopy = function (btn, text) {
             </div>
             <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: #8b98a9; line-height: 1.5;">Concepto: tu nombre + sede (ej. «Ana López GDL»)</div>
           </div>
-          <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c7d2dd; line-height: 1.5;"><div style="display: flex; gap: 10px;"><span style="color: #ec1876;">✓</span><span>Sin comisiones</span></div><div style="display: flex; gap: 10px;"><span style="color: #ec1876;">✓</span><span>Anticipo $2,500 o total $7,500 MXN</span></div></div>
+          <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c7d2dd; line-height: 1.5;"><div style="display: flex; gap: 10px;"><span style="color: #ec1876;">✓</span><span>Sin comisiones</span></div><div style="display: flex; gap: 10px;"><span style="color: #ec1876;">✓</span><span>Anticipo $2,500 o total $6,800 MXN</span></div></div>
           <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20ya%20hice%20mi%20transferencia%20a%20Banorte%20para%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB.%20Te%20env%C3%ADo%20mi%20comprobante.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="margin-top: auto; display: flex; justify-content: center; align-items: center; gap: 8px; background: #25d366; color: #05270f; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;">Enviar comprobante por WhatsApp</a>
         </div>
       </div>
       <div style="margin-top: 28px; border: 1px solid #1b2338; border-radius: 2px; background: #0b0f1a; padding: 26px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px;">
-          <div style="display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 0.9; color: #25d366; flex-shrink: 0;">1</span><div><div style="font-weight: 700; font-size: 15px; margin-bottom: 4px;">Elige tu sede y tu método</div><div style="color: #8b98a9; font-size: 13.5px; line-height: 1.55;">Aparta con $2,500 MXN o liquida los $7,500 MXN desde el inicio.</div></div></div>
+          <div style="display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 0.9; color: #25d366; flex-shrink: 0;">1</span><div><div style="font-weight: 700; font-size: 15px; margin-bottom: 4px;">Elige tu sede y tu método</div><div style="color: #8b98a9; font-size: 13.5px; line-height: 1.55;">Aparta con $2,500 MXN o liquida los $6,800 MXN desde el inicio.</div></div></div>
           <div style="display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 0.9; color: #25d366; flex-shrink: 0;">2</span><div><div style="font-weight: 700; font-size: 15px; margin-bottom: 4px;">Paga directo con Samuel</div><div style="color: #8b98a9; font-size: 13.5px; line-height: 1.55;">PayPal, Mercado Pago o transferencia Banorte. Sin intermediarios.</div></div></div>
           <div style="display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 0.9; color: #25d366; flex-shrink: 0;">3</span><div><div style="font-weight: 700; font-size: 15px; margin-bottom: 4px;">Recibe tu orden de apartado</div><div style="color: #8b98a9; font-size: 13.5px; line-height: 1.55;">Mándanos tu comprobante por WhatsApp y te enviamos tu folio con nombre, sede y monto.</div></div></div>
       </div>
@@ -811,7 +814,7 @@ window.dlCopy = function (btn, text) {
               <span>¿Cuánto cuesta y qué precio me toca?</span>
               <span data-faq-icon style="font-family: 'IBM Plex Mono', monospace; font-size: 18px; color: #00e5ff; flex-shrink: 0;">+</span>
             </button>
-            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">El precio regular del workshop es de $8,500 MXN. En preventa, solo los primeros 5 lugares de cada sede pagan $7,500 MXN, apartando con un anticipo de $2,500 MXN. Agotados esos 5 lugares, aplica el precio regular de $8,500 MXN, sujeto a disponibilidad.</div>
+            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">El precio regular del workshop es de $8,000 MXN. En preventa, solo los primeros 5 lugares de cada sede pagan $6,800 MXN, apartando con un anticipo de $2,500 MXN. Agotados esos 5 lugares, aplica el precio regular de $8,000 MXN, sujeto a disponibilidad.</div>
           </div>
           <div style="border-top: 1px solid #1b2338;">
             <button type="button" onclick="dlFaqToggle(this)" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px; background: none; border: none; color: #eaf2f7; font-family: 'Manrope', sans-serif; font-size: 16.5px; font-weight: 700; text-align: left; padding: 22px 4px; cursor: pointer;">
@@ -853,21 +856,21 @@ window.dlCopy = function (btn, text) {
               <span>¿Cómo aparto mi lugar?</span>
               <span data-faq-icon style="font-family: 'IBM Plex Mono', monospace; font-size: 18px; color: #00e5ff; flex-shrink: 0;">+</span>
             </button>
-            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">Escríbenos por WhatsApp indicando tu sede y paga tu anticipo de $2,500 MXN. En cuanto se confirma tu pago recibes tu orden de apartado con folio como comprobante, y tu lugar queda asegurado al precio de preventa de $7,500 MXN (solo para los primeros 5 lugares de cada sede).</div>
+            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">Escríbenos por WhatsApp indicando tu sede y paga tu anticipo de $2,500 MXN. En cuanto se confirma tu pago recibes tu orden de apartado con folio como comprobante, y tu lugar queda asegurado al precio de preventa de $6,800 MXN (solo para los primeros 5 lugares de cada sede).</div>
           </div>
           <div style="border-top: 1px solid #1b2338;">
             <button type="button" onclick="dlFaqToggle(this)" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px; background: none; border: none; color: #eaf2f7; font-family: 'Manrope', sans-serif; font-size: 16.5px; font-weight: 700; text-align: left; padding: 22px 4px; cursor: pointer;">
               <span>¿Qué formas de pago aceptan?</span>
               <span data-faq-icon style="font-family: 'IBM Plex Mono', monospace; font-size: 18px; color: #00e5ff; flex-shrink: 0;">+</span>
             </button>
-            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">PayPal (tarjeta de débito o crédito, Apple Pay o cuenta PayPal, con protección al comprador), transferencia SPEI a Banorte o Mercado Pago. Puedes pagar solo el anticipo de $2,500 MXN o liquidar el total de $7,500 MXN desde el inicio. El pago es directo con Samuel, sin intermediarios.</div>
+            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">PayPal (tarjeta de débito o crédito, Apple Pay o cuenta PayPal, con protección al comprador), transferencia SPEI a Banorte o Mercado Pago. Puedes pagar solo el anticipo de $2,500 MXN, liquidar el total de $6,800 MXN desde el inicio, o pagar a 3 meses sin intereses con tarjeta de crédito (3 pagos de $2,500 MXN, total $7,500 MXN) desde Mercado Pago. El pago es directo con Samuel, sin intermediarios.</div>
           </div>
           <div style="border-top: 1px solid #1b2338;">
             <button type="button" onclick="dlFaqToggle(this)" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px; background: none; border: none; color: #eaf2f7; font-family: 'Manrope', sans-serif; font-size: 16.5px; font-weight: 700; text-align: left; padding: 22px 4px; cursor: pointer;">
               <span>¿Cuándo liquido el resto?</span>
               <span data-faq-icon style="font-family: 'IBM Plex Mono', monospace; font-size: 18px; color: #00e5ff; flex-shrink: 0;">+</span>
             </button>
-            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">El resto ($5,000 MXN) se liquida antes de iniciar el taller, con cualquiera de los mismos métodos de pago. Te lo recordamos por WhatsApp unos días antes de tu fecha.</div>
+            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">El resto ($4,300 MXN) se liquida antes de iniciar el taller, con cualquiera de los mismos métodos de pago. Te lo recordamos por WhatsApp unos días antes de tu fecha.</div>
           </div>
           <div style="border-top: 1px solid #1b2338;">
             <button type="button" onclick="dlFaqToggle(this)" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px; background: none; border: none; color: #eaf2f7; font-family: 'Manrope', sans-serif; font-size: 16.5px; font-weight: 700; text-align: left; padding: 22px 4px; cursor: pointer;">
@@ -908,8 +911,8 @@ window.dlCopy = function (btn, text) {
       <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
         <span style="font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: #00e5ff; font-weight: 700;">⚡ Gira 2027 · 5 sedes · Preventa</span>
         <span style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap;">
-          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8b98a9; text-decoration: line-through;">$8,500</span>
-          <span style="font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 1; color: #00e5ff;">$7,500 <span style="font-size: 15px; color: #8b98a9;">MXN</span></span>
+          <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8b98a9; text-decoration: line-through;">$8,000</span>
+          <span style="font-family: 'Bebas Neue', sans-serif; font-size: 30px; line-height: 1; color: #00e5ff;">$6,800 <span style="font-size: 15px; color: #8b98a9;">MXN</span></span>
           <span style="font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; color: #8b98a9;">· $2,500 para apartar</span>
         </span>
       </div>
@@ -932,13 +935,13 @@ class Component extends DCLogic {
     const trackLead = () => { return window.trackMetaLead ? window.trackMetaLead() : true; };
 
     const faqsData = [
-      { q: '¿Cuánto cuesta y qué precio me toca?', a: 'El precio regular del workshop es de $8,500 MXN. En preventa, solo los primeros 5 lugares de cada sede pagan $7,500 MXN, apartando con un anticipo de $2,500 MXN. Agotados esos 5 lugares, aplica el precio regular de $8,500 MXN, sujeto a disponibilidad.' },
+      { q: '¿Cuánto cuesta y qué precio me toca?', a: 'El precio regular del workshop es de $8,000 MXN. En preventa, solo los primeros 5 lugares de cada sede pagan $6,800 MXN, apartando con un anticipo de $2,500 MXN. Agotados esos 5 lugares, aplica el precio regular de $8,000 MXN, sujeto a disponibilidad.' },
       { q: '¿Qué nivel necesito para tomar el taller?', a: 'Solo necesitas saber usar tu cámara en modo manual. No importa si nunca has usado luz artificial: el taller está diseñado para construir tu criterio de iluminación desde la base, y también para actualizar a fotógrafos con experiencia en eventos.' },
       { q: '¿Por qué luz continua LED y no solo flash?', a: 'Es lo más nuevo en estudio: con LED ves exactamente cómo caen la luz, las sombras y el color antes de disparar, en vez de adivinar con el flash. En el taller aprendes a configurar el ISO correcto para LED (normalmente entre 1600 y 4000, controlando el ruido), la apertura exacta y la potencia de cada luz, y cuándo conviene LED y cuándo flash. También trabajamos con flash para que domines los dos.' },
       { q: '¿Qué necesito llevar?', a: 'Tu cámara y un lente 24–70 mm, 35 mm o el lente de kit. Todo el equipo de iluminación (LED, flash, modificadores, fondos) lo pone el taller.' },
       { q: '¿Cuándo y dónde es el taller?', a: 'La Gira México 2027 visita 5 ciudades: Ciudad de México (30 y 31 de enero), Guadalajara (6 y 7 de febrero), Monterrey (20 y 21 de febrero), Querétaro (27 y 28 de febrero) y Tijuana (4 y 5 de marzo). Revisa la dirección y el mapa de cada sede en la sección de Ubicación.' },
       { q: '¿Qué incluye el precio?', a: 'Los dos días completos del workshop, práctica con dos modelos profesionales, todos los bonos (acciones y plugins, biblioteca de videos de edición y certificado oficial). Los viáticos — transporte, hospedaje y alimentos — corren por cuenta del alumno.' },
-      { q: '¿Cómo aparto mi lugar?', a: 'Escríbenos por WhatsApp indicando tu sede y paga tu anticipo de $2,500 MXN por PayPal, transferencia Banorte o Mercado Pago. En cuanto se confirma tu pago recibes tu orden de apartado con folio como comprobante, y tu lugar queda asegurado al precio de preventa de $7,500 MXN (solo para los primeros 5 lugares de cada sede).' },
+      { q: '¿Cómo aparto mi lugar?', a: 'Escríbenos por WhatsApp indicando tu sede y paga tu anticipo de $2,500 MXN por PayPal, transferencia Banorte o Mercado Pago. En cuanto se confirma tu pago recibes tu orden de apartado con folio como comprobante, y tu lugar queda asegurado al precio de preventa de $6,800 MXN (solo para los primeros 5 lugares de cada sede).' },
       { q: '¿Qué pasa si cancelo o no puedo asistir?', a: 'Si tú cancelas por enfermedad o por cualquier causa ajena al taller, el anticipo no es reembolsable. En cambio, si el taller se cancela por nuestra parte, tu anticipo se reembolsa al 100%.' },
     ];
 
@@ -971,8 +974,8 @@ class Component extends DCLogic {
       sliderUp: () => { this.dragging = false; },
       barDisplay: (this.props.mostrarBarraPrecio ?? true) ? 'block' : 'none',
       waHero: wa('Hola Samuel 👋 Quiero apartar mi lugar en el workshop "Domina la Luz en Estudio". ¿Me pasas los detalles del anticipo?'),
-      waBar: wa('Hola Samuel, vi la preventa de $7,500 MXN del workshop "Domina la Luz en Estudio" y quiero apartar mi lugar.'),
-      waPrecio: wa('Hola Samuel, quiero apartar mi lugar en preventa ($7,500 MXN) del workshop "Domina la Luz en Estudio". ¿Cómo hago el anticipo?'),
+      waBar: wa('Hola Samuel, vi la preventa de $6,800 MXN del workshop "Domina la Luz en Estudio" y quiero apartar mi lugar.'),
+      waPrecio: wa('Hola Samuel, quiero apartar mi lugar en preventa ($6,800 MXN) del workshop "Domina la Luz en Estudio". ¿Cómo hago el anticipo?'),
       waCiudad: wa('Hola Samuel, mi ciudad no está en la gira. ¿Habrá fecha del workshop "Domina la Luz en Estudio" cerca de mí?'),
       waCta2: wa('Hola Samuel, quiero apartar mi lugar en el workshop "Domina la Luz en Estudio" de la Gira México 2027 antes de que se llene.'),
       waFinal: wa('Hola Samuel, estoy listo para dominar la luz 💡 Quiero apartar mi lugar en el workshop "Domina la Luz en Estudio".'),
