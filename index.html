@@ -77,7 +77,7 @@ src="https://www.facebook.com/tr?id=1284225866366914&ev=PageView&noscript=1"/>
 window.DL_PAGOS = {
   // PayPal → Enlaces y botones de pago → crear link
   paypalAnticipo: 'https://www.paypal.com/ncp/payment/HVHU7YC7UHXPE', // link de $2,500 MXN
-  paypalTotal: 'https://www.paypal.com/ncp/payment/9G45F5EMPNGNE', // link de $6,800 MXN
+  paypalTotal: '', // sin link de PayPal por el total: el botón abre WhatsApp
   // Mercado Pago → Link de pago
   mercadoPagoAnticipo: 'https://mpago.la/2a2qW5m', // link de $2,500 MXN
   mercadoPagoTotal: 'https://mpago.la/1qiQRWM', // link de $6,800 MXN
@@ -113,6 +113,7 @@ window.dlCopy = function (btn, text) {
 <!-- ===== FIN CONFIGURACIÓN DE PAGOS ===== -->
 </head>
 <body>
+<a href="https://www.facebook.com/share/g/1JEYAF9buX/" target="_blank" rel="noopener" data-com="top" style="display:block;text-align:center;background:#1877f2;color:#fff;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.04em;padding:9px 14px;text-decoration:none;">👥 Únete gratis a la comunidad oficial «Domina la Luz» en Facebook · consejos de luz y fechas de talleres</a>
 <x-dc>
 <helmet>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -171,7 +172,7 @@ window.dlCopy = function (btn, text) {
             <a href="#pago" style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: #eaf2f7; border: 1px solid #2a3350; background: #0b0f1a; padding: 6px 10px; border-radius: 2px; text-decoration: none; white-space: nowrap;">Efectivo en OXXO</a>
             <a href="#pago" style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: #eaf2f7; border: 1px solid #2a3350; background: #0b0f1a; padding: 6px 10px; border-radius: 2px; text-decoration: none; white-space: nowrap;">🏦 Transferencia Banorte</a>
           </div>
-          <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20tengo%20una%20duda%20sobre%20el%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22%20antes%20de%20apartar%20mi%20lugar." target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="font-size: 14px; color: #25d366; text-decoration: none; font-weight: 600;">💬 ¿Dudas antes de pagar? Escríbeme por WhatsApp →</a>
+          <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20tengo%20una%20duda%20sobre%20el%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22%20antes%20de%20apartar%20mi%20lugar." target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="font-size: 14px; color: #25d366; text-decoration: none; font-weight: 600;">💬 ¿Dudas antes de pagar? Escríbeme por WhatsApp →</a>
         </div>
 
         <div style="display: flex; flex-wrap: wrap; gap: 8px;">
@@ -287,7 +288,7 @@ window.dlCopy = function (btn, text) {
           <a href="https://www.facebook.com/VestidosMaternidadTijuana/" target="_blank" rel="noopener" style="display: flex; justify-content: center; align-items: center; padding: 15px 20px; border-top: 1px solid #1b2338; color: #05070d; background: #00e5ff; text-decoration: none; font-weight: 800; font-size: 14.5px;">Ver estudio en Facebook →</a>
         </div>
       </div>
-      <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20tengo%20dudas%20sobre%20la%20sede%20del%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22%20en%20mi%20ciudad." target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="margin-top: 20px; border: 1px solid rgba(0,229,255,0.35); border-radius: 2px; padding: 16px 24px; background: rgba(0,229,255,0.04); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14.5px; color: #00e5ff; text-decoration: none;"><span style="font-weight: 700;">¿Dudas sobre tu sede o cómo llegar?</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px;">→ Pregúntame por WhatsApp</span></a>
+      <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20tengo%20dudas%20sobre%20la%20sede%20del%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22%20en%20mi%20ciudad." target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="margin-top: 20px; border: 1px solid rgba(0,229,255,0.35); border-radius: 2px; padding: 16px 24px; background: rgba(0,229,255,0.04); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14.5px; color: #00e5ff; text-decoration: none;"><span style="font-weight: 700;">¿Dudas sobre tu sede o cómo llegar?</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px;">→ Pregúntame por WhatsApp</span></a>
     </div>
   </section>
 
@@ -522,7 +523,7 @@ window.dlCopy = function (btn, text) {
         <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8b98a9;">¿Aún no decides?</div>
         <div style="font-size: 16.5px; font-weight: 700; color: #eaf2f7;">Descarga el itinerario completo del taller, minuto a minuto.</div>
       </div>
-      <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20el%20itinerario%20completo%20del%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22%20antes%20de%20decidir." target="_blank" rel="noopener" onclick="return window.trackMetaContact ? window.trackMetaContact() : true;" style="display: inline-flex; align-items: center; gap: 10px; border: 1px solid #1b2338; color: #eaf2f7; font-weight: 600; font-size: 15px; padding: 14px 24px; text-decoration: none; border-radius: 2px; white-space: nowrap; transition: border-color .15s ease, transform .15s ease;" style-hover="border-color: #00e5ff; transform: translateY(-2px);">📋 Descargar itinerario por WhatsApp</a>
+      <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20quiero%20el%20itinerario%20completo%20del%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22%20antes%20de%20decidir." target="_blank" rel="noopener" onclick="return window.trackMetaContact ? window.trackMetaContact() : true;" style="display: inline-flex; align-items: center; gap: 10px; border: 1px solid #1b2338; color: #eaf2f7; font-weight: 600; font-size: 15px; padding: 14px 24px; text-decoration: none; border-radius: 2px; white-space: nowrap; transition: border-color .15s ease, transform .15s ease;" style-hover="border-color: #00e5ff; transform: translateY(-2px);">📋 Descargar itinerario por WhatsApp</a>
     </div>
   </section>
 
@@ -585,7 +586,7 @@ window.dlCopy = function (btn, text) {
         <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px; padding: 15px 24px; border-bottom: 1px solid #131a2b; font-size: 14.5px;"><span style="font-weight: 600;">Monterrey <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8b98a9; font-weight: 400;">· 20 y 21 de febrero</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.1em; font-weight: 700; color: #00e5ff; border: 1px solid rgba(0,229,255,0.45); padding: 4px 10px; border-radius: 2px;">5 LUGARES EN PREVENTA</span></div>
         <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px; padding: 15px 24px; border-bottom: 1px solid #131a2b; font-size: 14.5px;"><span style="font-weight: 600;">Querétaro <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8b98a9; font-weight: 400;">· 27 y 28 de febrero</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.1em; font-weight: 700; color: #00e5ff; border: 1px solid rgba(0,229,255,0.45); padding: 4px 10px; border-radius: 2px;">5 LUGARES EN PREVENTA</span></div>
         <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 16px; padding: 15px 24px; border-bottom: 1px solid #131a2b; font-size: 14.5px;"><span style="font-weight: 600;">Tijuana <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8b98a9; font-weight: 400;">· 4 y 5 de marzo</span></span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.1em; font-weight: 700; color: #00e5ff; border: 1px solid rgba(0,229,255,0.45); padding: 4px 10px; border-radius: 2px;">5 LUGARES EN PREVENTA</span></div>
-        <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20mi%20ciudad%20no%20aparece%20en%20la%20Gira%20M%C3%A9xico%202027%20del%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22.%20%C2%BFHabr%C3%A1%20fecha%20cerca%20de%20m%C3%AD%3F" target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="display: flex; justify-content: space-between; gap: 16px; padding: 15px 24px; font-size: 14.5px; color: #00e5ff; text-decoration: none; background: rgba(0,229,255,0.04);"><span style="font-weight: 600;">¿Tu ciudad no está?</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px;">→ Pregunta por WhatsApp</span></a>
+        <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20mi%20ciudad%20no%20aparece%20en%20la%20Gira%20M%C3%A9xico%202027%20del%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22.%20%C2%BFHabr%C3%A1%20fecha%20cerca%20de%20m%C3%AD%3F" target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="display: flex; justify-content: space-between; gap: 16px; padding: 15px 24px; font-size: 14.5px; color: #00e5ff; text-decoration: none; background: rgba(0,229,255,0.04);"><span style="font-weight: 600;">¿Tu ciudad no está?</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px;">→ Pregunta por WhatsApp</span></a>
       </div>
     </div>
   </section>
@@ -608,8 +609,8 @@ window.dlCopy = function (btn, text) {
           </div>
           <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c7d2dd; line-height: 1.5;"><div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Tarjeta de débito o crédito, sin necesidad de cuenta PayPal</span></div><div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Protección al comprador de PayPal</span></div><div style="display: flex; gap: 10px;"><span style="color: #00e5ff;">✓</span><span>Apple Pay disponible en iPhone y Mac</span></div></div>
           <div style="display: flex; flex-direction: column; gap: 10px; margin-top: auto;">
-            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20apartar%20mi%20lugar%20en%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20PayPal%20%28%242%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="paypalAnticipo" data-amount="2500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #00e5ff; color: #05070d; border: 1px solid #00e5ff; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Apartar mi lugar</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$2,500 MXN →</span></a>
-            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20pagar%20el%20total%20de%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20PayPal%20%28%246%2C800%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="paypalTotal" data-amount="6800" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #2a3350; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar el total</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$6,800 MXN →</span></a>
+            <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20quiero%20apartar%20mi%20lugar%20en%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20PayPal%20%28%242%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="paypalAnticipo" data-amount="2500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #00e5ff; color: #05070d; border: 1px solid #00e5ff; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Apartar mi lugar</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$2,500 MXN →</span></a>
+            <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20quiero%20pagar%20el%20total%20de%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20PayPal%20%28%246%2C800%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="paypalTotal" data-amount="6800" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #2a3350; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar el total</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$6,800 MXN →</span></a>
           </div>
         </div>
         <div style="background: #0b0f1a; border-radius: 2px; padding: 30px 24px 24px; display: flex; flex-direction: column; gap: 18px; position: relative; border: 1px solid #1b2338;">
@@ -622,9 +623,9 @@ window.dlCopy = function (btn, text) {
           </div>
           <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c7d2dd; line-height: 1.5;"><div style="display: flex; gap: 10px;"><span style="color: #8b5cf6;">✓</span><span>Tarjeta, saldo Mercado Pago o efectivo en OXXO</span></div><div style="display: flex; gap: 10px;"><span style="color: #8b5cf6;">✓</span><span>Link de pago directo y seguro</span></div><div style="display: flex; gap: 10px;"><span style="color: #8b5cf6;">✓</span><span>Confirmación inmediata</span></div></div>
           <div style="display: flex; flex-direction: column; gap: 10px; margin-top: auto;">
-            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20apartar%20mi%20lugar%20en%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20Mercado%20Pago%20%28%242%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoAnticipo" data-amount="2500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #8b5cf6; color: #05070d; border: 1px solid #8b5cf6; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Apartar mi lugar</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$2,500 MXN →</span></a>
-            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20pagar%20el%20total%20de%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20Mercado%20Pago%20%28%246%2C800%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoTotal" data-amount="6800" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #2a3350; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar el total</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$6,800 MXN →</span></a>
-            <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20quiero%20pagar%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20a%203%20meses%20sin%20intereses%20%28%247%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoMSI" data-amount="7500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #8b5cf6; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Meses con tarjeta de crédito</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$7,500 MXN →</span></a>
+            <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20quiero%20apartar%20mi%20lugar%20en%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20Mercado%20Pago%20%28%242%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoAnticipo" data-amount="2500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: #8b5cf6; color: #05070d; border: 1px solid #8b5cf6; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Apartar mi lugar</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$2,500 MXN →</span></a>
+            <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20quiero%20pagar%20el%20total%20de%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20con%20Mercado%20Pago%20%28%246%2C800%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoTotal" data-amount="6800" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #2a3350; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Pagar el total</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$6,800 MXN →</span></a>
+            <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20quiero%20pagar%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB%20a%203%20meses%20sin%20intereses%20%28%247%2C500%20MXN%29.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" data-pay="mercadoPagoMSI" data-amount="7500" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; background: transparent; color: #eaf2f7; border: 1px solid #8b5cf6; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;"><span>Meses con tarjeta de crédito</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; white-space: nowrap;">$7,500 MXN →</span></a>
             <div style="font-size: 12px; color: #8b98a9; line-height: 1.5;">3 meses sin intereses: 3 pagos de $2,500 con tu tarjeta de crédito. Total $7,500 MXN.</div>
           </div>
         </div>
@@ -651,7 +652,7 @@ window.dlCopy = function (btn, text) {
             <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: #8b98a9; line-height: 1.5;">Concepto: tu nombre + sede (ej. «Ana López GDL»)</div>
           </div>
           <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c7d2dd; line-height: 1.5;"><div style="display: flex; gap: 10px;"><span style="color: #ec1876;">✓</span><span>Sin comisiones</span></div><div style="display: flex; gap: 10px;"><span style="color: #ec1876;">✓</span><span>Anticipo $2,500 o total $6,800 MXN</span></div></div>
-          <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20ya%20hice%20mi%20transferencia%20a%20Banorte%20para%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB.%20Te%20env%C3%ADo%20mi%20comprobante.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="margin-top: auto; display: flex; justify-content: center; align-items: center; gap: 8px; background: #25d366; color: #05270f; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;">Enviar comprobante por WhatsApp</a>
+          <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20ya%20hice%20mi%20transferencia%20a%20Banorte%20para%20%C2%ABDomina%20la%20Luz%20en%20Estudio%C2%BB.%20Te%20env%C3%ADo%20mi%20comprobante.%20Mi%20sede%20es%3A%20____" target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="margin-top: auto; display: flex; justify-content: center; align-items: center; gap: 8px; background: #25d366; color: #05270f; font-weight: 800; font-size: 14.5px; padding: 13px 16px; text-decoration: none; border-radius: 2px;">Enviar comprobante por WhatsApp</a>
         </div>
       </div>
       <div style="margin-top: 28px; border: 1px solid #1b2338; border-radius: 2px; background: #0b0f1a; padding: 26px 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px;">
@@ -729,6 +730,19 @@ window.dlCopy = function (btn, text) {
   </section>
 
   <!-- ============ TESTIMONIOS ============ -->
+  <!-- ============ COMUNIDAD FACEBOOK ============ -->
+  <section data-screen-label="Comunidad" style="border-bottom: 1px solid #151b2b;">
+    <div style="max-width: 1100px; margin: 0 auto; padding: 44px 32px;">
+      <div style="border: 1px solid #1877f2; border-radius: 2px; padding: 26px 28px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; background: rgba(24,119,242,0.07);">
+        <div style="flex: 1; min-width: 240px;">
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #5aa2ff; margin-bottom: 8px;">Comunidad oficial</div>
+          <div style="font-size: 16.5px; font-weight: 700; line-height: 1.4;">Fotógrafos de varias ciudades comparten sus esquemas de luz y resultados en «Domina la Luz». Entra gratis y entérate de las fechas presenciales y de los talleres en línea.</div>
+        </div>
+        <a href="https://www.facebook.com/share/g/1JEYAF9buX/" target="_blank" rel="noopener" style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; background: #1877f2; color: #fff; padding: 14px 22px; border-radius: 2px; text-decoration: none; white-space: nowrap;">Unirme a la comunidad →</a>
+      </div>
+    </div>
+  </section>
+
   <section data-screen-label="Testimonios" style="border-bottom: 1px solid #151b2b;">
     <div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px;">
       <h2 style="font-family: 'Bebas Neue', sans-serif; font-size: clamp(38px, 4.5vw, 60px); margin: 0 0 48px; line-height: 1;">Lo que dicen <span style="color: #00e5ff;">los alumnos</span></h2>
@@ -773,15 +787,14 @@ window.dlCopy = function (btn, text) {
         <div style="background: #0b0f1a; border: 1px solid rgba(236,24,118,0.35); border-radius: 2px; padding: 32px 28px;">
           <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #ec1876; margin-bottom: 22px;">Quizá todavía no es para ti si…</div>
           <div style="display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.5;">
-            <div style="display: flex; gap: 12px;"><span style="color: #ec1876;">✕</span><span>Aún no has usado tu cámara en modo manual</span></div>
-            <div style="display: flex; gap: 12px;"><span style="color: #ec1876;">✕</span><span>Nunca has tomado una cámara en tus manos</span></div>
-            <div style="display: flex; gap: 12px;"><span style="color: #ec1876;">✕</span><span>Prefieres solo teoría y no practicar en el set</span></div>
+            <div style="display: flex; gap: 12px;"><span style="color: #ec1876;">✕</span><span>Todavía no tienes una cámara propia</span></div>
+                        <div style="display: flex; gap: 12px;"><span style="color: #ec1876;">✕</span><span>Prefieres solo teoría y no practicar en el set</span></div>
           </div>
         </div>
       </div>
       <div style="margin-top: 20px; border: 1px solid #00e5ff; border-radius: 2px; padding: 26px 28px; display: flex; align-items: center; gap: 18px; background: rgba(0,229,255,0.04);">
         <span style="font-family: 'Bebas Neue', sans-serif; font-size: 30px; color: #00e5ff; line-height: 1;">!</span>
-        <span style="font-size: 16.5px; font-weight: 700;">Lo que necesitas: tu cámara y ganas de practicar en el set.</span>
+        <span style="font-size: 16.5px; font-weight: 700;">Lo que necesitas: tu cámara propia y ganas de practicar en el set.</span>
       </div>
     </div>
   </section>
@@ -828,7 +841,7 @@ window.dlCopy = function (btn, text) {
               <span>¿Qué nivel necesito para tomar el taller?</span>
               <span data-faq-icon style="font-family: 'IBM Plex Mono', monospace; font-size: 18px; color: #00e5ff; flex-shrink: 0;">+</span>
             </button>
-            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">Solo necesitas saber usar tu cámara en modo manual. No importa si nunca has usado luz artificial: el taller está diseñado para construir tu criterio de iluminación desde la base, y también para actualizar a fotógrafos con experiencia en eventos.</div>
+            <div style="display: none; padding: 0 4px 24px; color: #8b98a9; font-size: 15px; line-height: 1.7;">Solo necesitas tener tu cámara propia y ganas de practicar en el set. Si todavía no la dominas en manual, en el taller te enseñamos los valores de cámara para luz LED (ISO, velocidad y apertura). No importa si nunca has usado luz artificial: el taller está diseñado para construir tu criterio de iluminación desde la base, y también para actualizar a fotógrafos con experiencia en eventos.</div>
           </div>
           <div style="border-top: 1px solid #1b2338;">
             <button type="button" onclick="dlFaqToggle(this)" aria-expanded="false" style="width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px; background: none; border: none; color: #eaf2f7; font-family: 'Manrope', sans-serif; font-size: 16.5px; font-weight: 700; text-align: left; padding: 22px 4px; cursor: pointer;">
@@ -893,7 +906,7 @@ window.dlCopy = function (btn, text) {
         <span style="display: block; color: transparent; -webkit-text-stroke: 2px #00e5ff;">SE DOMINA.</span>
       </h2>
       <a href="#pago" style="display: inline-flex; align-items: center; gap: 10px; background: #00e5ff; color: #05070d; font-weight: 800; font-size: 17px; padding: 18px 36px; text-decoration: none; border-radius: 2px; transition: transform .15s ease, box-shadow .15s ease;" style-hover="transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,229,255,0.35);">Apartar mi lugar →</a>
-      <a href="https://wa.me/526623391243?text=Hola%20Samuel%2C%20tengo%20una%20duda%20sobre%20el%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22%20antes%20de%20apartar%20mi%20lugar." target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="font-size: 14px; color: #25d366; text-decoration: none; font-weight: 600;">💬 ¿Dudas antes de pagar? Escríbeme por WhatsApp →</a>
+      <a href="https://wa.me/526331095563?text=Hola%20Samuel%2C%20tengo%20una%20duda%20sobre%20el%20workshop%20%22Domina%20la%20Luz%20en%20Estudio%22%20antes%20de%20apartar%20mi%20lugar." target="_blank" rel="noopener" onclick="return window.trackMetaLead ? window.trackMetaLead() : true;" style="font-size: 14px; color: #25d366; text-decoration: none; font-weight: 600;">💬 ¿Dudas antes de pagar? Escríbeme por WhatsApp →</a>
       <div style="border-top: 1px solid #151b2b; width: 100%; padding-top: 32px; margin-top: 24px; display: flex; flex-direction: column; gap: 18px; align-items: center;">
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
           <a href="https://www.instagram.com/photographysamuelleon/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 12px; background: linear-gradient(45deg, #f9ce34 0%, #ee2a7b 50%, #6228d7 100%); border-radius: 12px; padding: 13px 22px; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease;" style-hover="transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,0.5);"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true"><rect x="3" y="3" width="20" height="20" rx="6" stroke="#ffffff" stroke-width="3.5"></rect><circle cx="13" cy="13" r="4.4" stroke="#ffffff" stroke-width="3.5"></circle><circle cx="18.9" cy="7.1" r="1.7" fill="#ffffff"></circle></svg><span style="display: flex; flex-direction: column; align-items: flex-start; gap: 3px;"><span style="font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 0.95rem; color: #ffffff; line-height: 1;">Instagram</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 0.62rem; color: #ffffff; opacity: 0.85; line-height: 1;">@photographysamuelleon</span></span></a>
@@ -923,20 +936,20 @@ window.dlCopy = function (btn, text) {
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
-  &quot;whatsappNumero&quot;: { &quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;526623391243&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contacto&quot; },
+  &quot;whatsappNumero&quot;: { &quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;526331095563&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contacto&quot; },
   &quot;mostrarBarraPrecio&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Comportamiento&quot; }
 }">
 class Component extends DCLogic {
   state = { faq: -1, slider: 50 };
 
   renderVals() {
-    const num = this.props.whatsappNumero ?? '526623391243';
+    const num = this.props.whatsappNumero ?? '526331095563';
     const wa = (msg) => 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
     const trackLead = () => { return window.trackMetaLead ? window.trackMetaLead() : true; };
 
     const faqsData = [
       { q: '¿Cuánto cuesta y qué precio me toca?', a: 'El precio regular del workshop es de $8,000 MXN. En preventa, solo los primeros 5 lugares de cada sede pagan $6,800 MXN, apartando con un anticipo de $2,500 MXN. Agotados esos 5 lugares, aplica el precio regular de $8,000 MXN, sujeto a disponibilidad.' },
-      { q: '¿Qué nivel necesito para tomar el taller?', a: 'Solo necesitas saber usar tu cámara en modo manual. No importa si nunca has usado luz artificial: el taller está diseñado para construir tu criterio de iluminación desde la base, y también para actualizar a fotógrafos con experiencia en eventos.' },
+      { q: '¿Qué nivel necesito para tomar el taller?', a: 'Solo necesitas tener tu cámara propia y ganas de practicar en el set. Si todavía no la dominas en manual, en el taller te enseñamos los valores de cámara para luz LED (ISO, velocidad y apertura). No importa si nunca has usado luz artificial: el taller está diseñado para construir tu criterio de iluminación desde la base, y también para actualizar a fotógrafos con experiencia en eventos.' },
       { q: '¿Por qué luz continua LED y no solo flash?', a: 'Es lo más nuevo en estudio: con LED ves exactamente cómo caen la luz, las sombras y el color antes de disparar, en vez de adivinar con el flash. En el taller aprendes a configurar el ISO correcto para LED (normalmente entre 1600 y 4000, controlando el ruido), la apertura exacta y la potencia de cada luz, y cuándo conviene LED y cuándo flash. También trabajamos con flash para que domines los dos.' },
       { q: '¿Qué necesito llevar?', a: 'Tu cámara y un lente 24–70 mm, 35 mm o el lente de kit. Todo el equipo de iluminación (LED, flash, modificadores, fondos) lo pone el taller.' },
       { q: '¿Cuándo y dónde es el taller?', a: 'La Gira México 2027 visita 5 ciudades: Ciudad de México (30 y 31 de enero), Guadalajara (6 y 7 de febrero), Monterrey (20 y 21 de febrero), Querétaro (27 y 28 de febrero) y Tijuana (4 y 5 de marzo). Revisa la dirección y el mapa de cada sede en la sección de Ubicación.' },
